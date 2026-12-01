@@ -7,10 +7,9 @@ qt_standard_project_setup()
 
 qt_add_executable(Creation_Consoler
     WIN32 MACOSX_BUNDLE
-    main.cpp
-    main.cpp
-    main.h
-    main.ui
+    mainwindow.cpp
+    mainwindow.h
+    mainwindow.ui
 )
 
 qt_add_translations(

@@ -1,5 +1,5 @@
-#include "main.h"
-#include "ui_main.h"
+#include "mainwindow.h"
+#include "ui_mainwindow.h"
 
 Main::Main(QWidget *parent)
     : QMainWindow(parent)
