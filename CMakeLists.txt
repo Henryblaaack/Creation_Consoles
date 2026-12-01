@@ -10,6 +10,7 @@ qt_add_executable(Creation_Consoler
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    main.cpp
 )
 
 qt_add_translations(
