@@ -11,6 +11,14 @@ qt_add_executable(Creation_Consoler
     mainwindow.h
     mainwindow.ui
     main.cpp
+    background.png
+)
+
+set_target_properties(Creation_Consoler PROPERTIES AUTORCC ON)
+
+target_sources(Creation_Consoler
+    PRIVATE
+        main_ui.qrc
 )
 
 qt_add_translations(
